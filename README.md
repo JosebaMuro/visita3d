@@ -1,5 +1,7 @@
 # Visita 3D (app Android)
 
+Descarga el APK: [descargas/Visita3D-0.3.0.apk](descargas/Visita3D-0.3.0.apk) (pulsa «Download raw file»). Funciona sin internet.
+
 App para preparar una visita virtual 360° de un local a partir de fotos.
 
 ## Uso
